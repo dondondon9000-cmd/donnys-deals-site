@@ -84,11 +84,6 @@ img { max-width: 100%; display: block; }
   border: 0;
 }
 
-@media (max-width: 420px) {
-  .site-nav { gap: 0.9rem; font-size: 0.8rem; }
-  .brand-logo { width: 46px; height: 46px; }
-}
-
 .site-nav {
   display: flex;
   gap: 1.5rem;
@@ -104,6 +99,15 @@ img { max-width: 100%; display: block; }
 
 .site-nav a:hover {
   border-color: var(--rust);
+}
+
+@media (max-width: 420px) {
+  .site-header { padding: .4rem .75rem; gap: .55rem; }
+  .site-header .brand { flex: none; }
+  .brand-logo { width: 42px; height: 42px; }
+  .site-nav { min-width: 0; flex-wrap: wrap; justify-content: flex-end; gap: 0 .6rem; font-size: .78rem; }
+  .site-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  main > section[id] { scroll-margin-top: 108px; }
 }
 
 /* Hero */
